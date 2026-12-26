@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated pages: they hold MLX-Serve's code and a server address
+*.html
+
+# OS and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Local pointer files
+AGENTS.md
+CLAUDE.md
