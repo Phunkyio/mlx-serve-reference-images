@@ -101,3 +101,7 @@ The tests use a stand-in for MLX-Serve.
 - The changes match the page's minified code, so an MLX-Serve update can break them.
 - Each address, and the HTML file, keeps its own chats and image library in the browser.
 - References work for images only, not for video.
+
+## License
+
+[MIT](LICENSE)
